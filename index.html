@@ -459,13 +459,24 @@
             <label for="form-message">Message</label>
             <textarea id="form-message" name="message" required placeholder="Write your message here..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" data-magnetic>
-            <span>Send Message</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-          </button>
+          <button
+  type="button"
+  class="btn btn-primary"
+  data-magnetic
+  onclick="window.open('https://wa.me/9779742483084?text=Hello%2C%20I%20would%20like%20to%20contact%20you.', '_blank')"
+>
+  <span>Send Message</span>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+       stroke="currentColor" stroke-width="2.5">
+    <line x1="22" y1="2" x2="11" y2="13"></line>
+    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+  </svg>
+</button>
+
         </form>
       </div>
     </section>
+
 
   </main>
 
